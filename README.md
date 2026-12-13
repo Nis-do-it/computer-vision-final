@@ -1,7 +1,5 @@
 # Independent CNN Project - Dice Face Classification
-Budhathoki Nisha 2024991035
 Computer Vision, 2026-2
-final project 
 
 ## Setup
     pip install -r requirements.txt
@@ -22,3 +20,5 @@ Place your dice photos (named like die2_four_desk_lamp_003.jpg) in `data/raw/<cl
 ## Dataset and references
 (Cite TrashNet and any tutorials/resources used.)
 
+## AI assistance disclosure
+(Describe honestly how AI was used, e.g. explaining concepts, debugging errors. Core code written by me.)
